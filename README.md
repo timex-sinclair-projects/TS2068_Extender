@@ -13,6 +13,10 @@ Each slot also has a jumper to allow for passing the /BE signal forward to the d
 via the BUSISO pin. For devices that use /BE and recognizes the BUSISO pin going low, the device in the lower slot number will avoid
 asserting /BE.
 
+## Case
+
+A 3D-printable case for the board, designed by Dennis (monzamess on Thingiverse), is in the [case](case/README.md) folder.
+
 ## Assembly
 
 1. Start with the lowest profile components: the resistors and power diode (D1). The resistors have no orientation but the white band of D1 aligns with the white band on the circuit board.
